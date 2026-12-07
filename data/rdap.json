@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-02",
- "publication": "2026-11-20T23:00:03Z",
+ "asOf": "2026-12-07",
+ "publication": "2026-12-02T20:00:03Z",
  "tlds": {
   "kg": "http://rdap.cctld.kg/",
   "mg": "http://rdap.nic.mg/",
@@ -806,6 +806,7 @@
   "gdn": "https://rdap.nic.gdn/",
   "gea": "https://rdap.nic.gea/",
   "george": "https://rdap.nic.george/",
+  "gf": "https://rdap.nic.gf/",
   "gmx": "https://rdap.nic.gmx/",
   "godaddy": "https://rdap.nic.godaddy/",
   "gov": "https://rdap.nic.gov/rdap/",
@@ -866,6 +867,7 @@
   "moe": "https://rdap.nic.moe/",
   "monash": "https://rdap.nic.monash/",
   "moto": "https://rdap.nic.moto/",
+  "mq": "https://rdap.nic.mq/",
   "ms": "https://rdap.nic.ms/",
   "msd": "https://rdap.nic.msd/",
   "museum": "https://rdap.nic.museum/",
